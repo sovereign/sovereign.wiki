@@ -4,7 +4,7 @@ I use this setup from my Mac like this:
 
 * I read email in "Airmail":https://itunes.apple.com/us/app/airmail/id573171375?mt=12.
 * I manage my calendar and contacts via the Apple-provided Calendar.app and Contacts.app. See "ownCloud's docs":http://doc.owncloud.com/server/5.0EE/user_manual/pim/index.html to get it set up.
-* I connect to the VPS via "Viscosity":http://www.sparklabs.com/viscosity/. It has some dumb DNS bug right now so I have to point my machine to "OpenDNS":https://use.opendns.com/ in order to resolve names. Despite that, it's better than the "alternative":https://code.google.com/p/tunnelblick/.
+* I connect to the VPN via "Viscosity":http://www.sparklabs.com/viscosity/. It has some dumb DNS bug right now so I have to point my machine to "OpenDNS":https://use.opendns.com/ in order to resolve names. Despite that, it's better than the "alternative":https://code.google.com/p/tunnelblick/.
 * I connect to the IRC bouncer with "Textual":http://www.codeux.com/textual/.
 * I run the "ownCloud sync client":https://owncloud.com/download for Dropbox-like file sync.
 * I manage my blog and other sites with "Jekyll":http://jekyllrb.com/ locally, then push the resulting builds up to the server via "rsync":https://rsync.samba.org/ over SSH.
