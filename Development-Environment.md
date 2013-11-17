@@ -55,13 +55,34 @@ Now you can navigate to the services running on the VM by accessing URLs such as
 ### Running the Test Suite
 
 The test suite performs checks by connecting to the running services on the VM. Run it from outside the VM.
+
+The tests are written in python and require a couple dependencies:
 ```bash
-$ ./tests.sh
-test_ssh: PASSED
-test_smtp: PASSED
-…
+$ pip install requests nose
 ```
-Careful. If you run it too often, you might get locked out by `fail2ban`.
+
+Then, run them with `nosetests`:
+```bash
+$ nosetests -v
+ZNC is accepting encrypted logins ... ok
+IMAP without SSL is NOT available ... ok
+Email sent from an MTA is delivered ... ok
+Email sent from an MTA via SMTP+TLS has X-DSPAM and TLS headers ... ok
+Email sent from an MTA via SMTP+TLS is delivered ... ok
+Email sent from an MUA via SMTPS is delivered ... ok
+Email sent from an MUA has DKIM and TLS headers ... ok
+SMTPS with no authentication is rejected ... ok
+SSH is responding with its banner ... ok
+Blog is redirecting to https ... ok
+ownCloud is redirecting to https and displaying login page ... ok
+Webmail is redirecting to https and displaying login page ... ok
+ZNC web interface is displaying login page ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 113.388s
+
+OK
+```
 
 
 ### Rerunning Ansible
