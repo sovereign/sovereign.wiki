@@ -47,6 +47,7 @@ Add these to your `/etc/hosts` file:
 172.16.100.2 www.sovereign.local
 172.16.100.2 mail.sovereign.local
 172.16.100.2 cloud.sovereign.local
+172.16.100.2 news.sovereign.local
 ```
 
 Now you can navigate to the services running on the VM by accessing URLs such as https://mail.sovereign.local. Note that the services will be using a self-signed certificate.
@@ -75,11 +76,14 @@ SMTPS with no authentication is rejected ... ok
 SSH is responding with its banner ... ok
 Blog is redirecting to https ... ok
 ownCloud is redirecting to https and displaying login page ... ok
+selfoss is redirecting to https and displaying login page ... ok
 Webmail is redirecting to https and displaying login page ... ok
 ZNC web interface is displaying login page ... ok
+Prosody is listening on 5222 for clients and requiring TLS ... ok
+Prosody is listening on 5269 for servers ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 113.388s
+Ran 16 tests in 121.355s
 
 OK
 ```
