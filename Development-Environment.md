@@ -71,6 +71,7 @@ Email sent from an MTA is delivered ... ok
 Email sent from an MTA via SMTP+TLS has X-DSPAM and TLS headers ... ok
 Email sent from an MTA via SMTP+TLS is delivered ... ok
 Email sent from an MUA via SMTPS is delivered ... ok
+Email sent to address with delimiter is delivered ... ok
 Email sent from an MUA has DKIM and TLS headers ... ok
 SMTPS with no authentication is rejected ... ok
 SSH is responding with its banner ... ok
@@ -79,11 +80,13 @@ ownCloud is redirecting to https and displaying login page ... ok
 selfoss is redirecting to https and displaying login page ... ok
 Webmail is redirecting to https and displaying login page ... ok
 ZNC web interface is displaying login page ... ok
+test_zpush_http_unauthorized (tests.WebTests) ... ok
+test_zpush_https (tests.WebTests) ... ok
 Prosody is listening on 5222 for clients and requiring TLS ... ok
 Prosody is listening on 5269 for servers ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 121.355s
+Ran 19 tests in 143.398s
 
 OK
 ```
