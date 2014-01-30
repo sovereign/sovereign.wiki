@@ -67,6 +67,8 @@ Then, run them with `nosetests`:
 $ nosetests -v
 ZNC is accepting encrypted logins ... ok
 IMAP without SSL is NOT available ... ok
+POP3 without SSL is NOT available ... ok
+Connects with POP3S and asserts the existance of an email, then deletes it ... ok
 Email sent from an MTA is delivered ... ok
 Email sent from an MTA via SMTP+TLS has X-DSPAM and TLS headers ... ok
 Email sent from an MTA via SMTP+TLS is delivered ... ok
@@ -86,7 +88,7 @@ Prosody is listening on 5222 for clients and requiring TLS ... ok
 Prosody is listening on 5269 for servers ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 143.398s
+Ran 21 tests in 178.979s
 
 OK
 ```
