@@ -39,7 +39,7 @@ vagrant@sovereign:~$
 ```
 
 
-### Testing Interactively
+### Testing
 
 Add these to your `/etc/hosts` file:
 ```
@@ -48,6 +48,7 @@ Add these to your `/etc/hosts` file:
 172.16.100.2 mail.sovereign.local
 172.16.100.2 cloud.sovereign.local
 172.16.100.2 news.sovereign.local
+172.16.100.2 www.friend.sovereign.local
 ```
 
 Now you can navigate to the services running on the VM by accessing URLs such as https://mail.sovereign.local. Note that the services will be using a self-signed certificate.
