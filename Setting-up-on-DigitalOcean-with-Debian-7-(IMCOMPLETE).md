@@ -47,5 +47,11 @@ openssl x509 -req -days 365 -in mycert.csr -signkey roles/common/files/wildcard_
 cp roles/common/files/wildcard_public_cert.crt roles/common/files/wildcard_ca.pem
 ```
 * Open up the ```hosts``` file and delete everything in it. Put your server's IP in there.
+
 # Run sovereign
 * Run the command ```ansible-playbook -i ./hosts site.yml```. Ignore the encfs error. There will be an error on "Enable ufw", at which point you want to run ```ansible-playbook -i ./hosts site.yml``` again. There will be another error when it tries and builds ZNC. This should be the last error. Run ```ansible-playbook -i ./hosts site.yml``` again. If anything else errors out, keep running ```ansible-playbook -i ./hosts site.yml```.
+
+# Set up DNS
+* Go to the DNS section of the DigitalOcean control panel. Click "add record" and replicate what you see in this image:
+![DigitalOcean DNS](http://i.imgur.com/xl8XN2K.png)
+Where ```/etc/opendkim/keys/*/default.txt``` is, you're going to need to SSH into your server and read what that file is. So SSH in and issue the command ```more /etc/opendkim/keys/*/default.txt``` and copy and paste the stuff in quotes, quotes included.
