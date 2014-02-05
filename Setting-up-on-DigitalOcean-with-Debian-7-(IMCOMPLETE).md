@@ -54,4 +54,4 @@ cp roles/common/files/wildcard_public_cert.crt roles/common/files/wildcard_ca.pe
 # Set up DNS
 * Go to the DNS section of the DigitalOcean control panel. Click "add record" and replicate what you see in this image:
 ![DigitalOcean DNS](http://i.imgur.com/xl8XN2K.png)
-Where ```/etc/opendkim/keys/*/default.txt``` is, you're going to need to SSH into your server and read what that file is. So SSH in and issue the command ```more /etc/opendkim/keys/*/default.txt``` and copy and paste the stuff in quotes, quotes included.
+Where ```/etc/opendkim/keys/*/default.txt``` is, you're going to need to SSH into your server and read what that file is. So SSH in and go into a fake root shell by typing ```sudo -s``` and issue the command ```more /etc/opendkim/keys/*/default.txt```. Copy and paste the stuff in quotes, quotes included.
