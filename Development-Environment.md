@@ -48,6 +48,7 @@ Add these to your `/etc/hosts` file:
 172.16.100.2 mail.sovereign.local
 172.16.100.2 cloud.sovereign.local
 172.16.100.2 news.sovereign.local
+172.16.100.2 git.sovereign.local
 172.16.100.2 www.friend.sovereign.local
 ```
 
