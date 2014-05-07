@@ -36,6 +36,8 @@ rm -rf /var/www
 tarsnap -x -v -C / -f 20140506-030001-daily-var/www
 ```
 
-7. Switch the DNS over
+7. Switch the DNS over to your new server's IP
+
+8. [Update your DKIM DNS records](https://github.com/al3x/sovereign#6-set-up-dns), since your new server will have generated new keys.
 
 8. Turn on the services
