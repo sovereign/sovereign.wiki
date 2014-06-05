@@ -22,7 +22,7 @@
 
 6. Determine which archives to restore
    ```
-root@vps3:~# tarsnap —list-archives | sort
+root@vps3:~# tarsnap --list-archives | sort
 ```
 
 7. Restore each one in a `screen` window. It might take a while — I only got ~2Mbps on each tarsnap restore command. By running all of the restore commands simultaneously you can get a higher aggregate download rate.
