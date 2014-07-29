@@ -9,10 +9,11 @@ You’ll need to install [VirtualBox](http://www.virtualbox.org/) and [Vagrant](
 ### Launching the VM
 
 From within the Sovereign repo, run 
+
 ```bash
 $ vagrant up
 Bringing machine 'default' up with 'virtualbox' provider...
-[default] Importing base box 'wheezy64'...
+[default] Importing base box 'debian75'...
 …
 [default] Running provisioner: ansible...
 …
@@ -20,9 +21,10 @@ Bringing machine 'default' up with 'virtualbox' provider...
 …
 ```
 
-The first time you run this, it will download a ~300MB VM image called wheezy64.box. You can generate this yourself if you prefer. It is a plain vanilla Debian 7.2 64bit box made with veewee.
+The first time you run this, it will download a ~300MB VM image called debian75.box. You can generate this yourself if you prefer. It is a plain vanilla Debian 7.5 64bit box made with veewee.
 
 When `vagrant up` finishes, you will have a fully installed Sovereign instance running in a VM. To ssh to it, run
+
 ```bash
 $ vagrant ssh
 Linux wheezy64 3.2.0-4-amd64 #1 SMP Debian 3.2.51-1 x86_64
@@ -42,14 +44,15 @@ vagrant@sovereign:~$
 ### Testing
 
 Add these to your `/etc/hosts` file:
+
 ```
+172.16.100.2 cloud.sovereign.local
+172.16.100.2 git.sovereign.local
+172.16.100.2 mail.sovereign.local
+172.16.100.2 newebe.sovereign.local
+172.16.100.2 news.sovereign.local
 172.16.100.2 sovereign.local
 172.16.100.2 www.sovereign.local
-172.16.100.2 mail.sovereign.local
-172.16.100.2 cloud.sovereign.local
-172.16.100.2 news.sovereign.local
-172.16.100.2 git.sovereign.local
-172.16.100.2 www.friend.sovereign.local
 ```
 
 Now you can navigate to the services running on the VM by accessing URLs such as https://mail.sovereign.local. Note that the services will be using a self-signed certificate.
@@ -60,11 +63,13 @@ Now you can navigate to the services running on the VM by accessing URLs such as
 The test suite performs checks by connecting to the running services on the VM. Run it from outside the VM.
 
 The tests are written in python and require a couple dependencies:
+
 ```bash
 $ pip install requests nose
 ```
 
 Then, run them with `nosetests`:
+
 ```bash
 $ nosetests -v
 ZNC is accepting encrypted logins ... ok
@@ -99,6 +104,7 @@ OK
 ### Rerunning Ansible
 
 As you make changes to your playbook, you can rerun it against the VM:
+
 ```bash
 $ vagrant provision
 ```
