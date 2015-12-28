@@ -26,3 +26,10 @@ After you've enabled the `vpn` role, here is how you use it.  The Ansible script
 8. Ok the dialogs and verify you can connect.
 
 Once you know it works, I recommend you export your configuration to back it up.  You may also want to configure your network connection to automatically connect to your VPN using the profile you just set up.  This can be done by editing the network connection, e.g., your wireless connection, and reviewing the General tab.
+
+## Android
+
+1. Install `OpenVPN Connect` from the Google Play Store.
+2. Copy `/etc/openvpn/phone/DOMAIN.ovpn` from the server to your phone.  (ownCloud is a nice way to do this.)
+3. Launch `OpenVPN Connect` and configure it to use `DOMAIN.ovpn`.
+
