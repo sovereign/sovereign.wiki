@@ -56,8 +56,9 @@ Add these to your `/etc/hosts` file:
 172.16.100.2 autoconfig.sovereign.local
 ```
 
-Now you can navigate to the services running on the VM by accessing URLs such as https://mail.sovereign.local. Note that the services will be using a self-signed certificate.
+Now you can navigate to the services running on the VM by accessing URLs such as https://mail.sovereign.local.
 
+When you configure for deployment, you will use a self-signed certificate.  When generating it, use "*.sovereign.local" for the FQDN.  You can take defaults for all other fields.
 
 ### Running the Test Suite
 
