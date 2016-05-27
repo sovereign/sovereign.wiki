@@ -17,8 +17,8 @@ After you've enabled the `vpn` role, here is how you use it.  The Ansible script
 5. Press the `Advanced` button and set the following option on the General tab.
     * Check `Use LZO data compression`
 6. Staying in advanced configuration, set the following options on the Security tab.
-    * Cipher: AES-256-CBC
-    * HMAC Authentication: SHA-512
+    * Cipher: AES-256-CFB (jessie server: AES-256-CBC)
+    * HMAC Authentication: SHA-256 (jessie server: SHA-512)
 7. Staying in the advanced configuration, set the following options on the TLS Authentication tab.
     * Check `Use additional TLS authentication`
     * Set the key file to the `ta.key` file you downloaded from the server
