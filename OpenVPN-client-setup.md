@@ -6,7 +6,7 @@ After you've enabled the `vpn` role, here is how you use it.  The Ansible script
 2. Copy the file `/etc/openvpn/laptop/DOMAIN.ovpn` from the server.
 3. From the Viscosity menu bar helper, choose Preferences. Click the + sign and import from File. Browse to the .ovpn file you downloaded. The profile should be imported automatically. Then connect to laptop to start the VPN.
 
-## Ubuntu
+## Debian and Ubuntu
 
 1. Install the `network-manager-openvpn` package.
 2. Copy the directory `/etc/openvpn/laptop` from the server.
@@ -17,8 +17,8 @@ After you've enabled the `vpn` role, here is how you use it.  The Ansible script
 5. Press the `Advanced` button and set the following option on the General tab.
     * Check `Use LZO data compression`
 6. Staying in advanced configuration, set the following options on the Security tab.
-    * Cipher: AES-256-CFB
-    * HMAC Authentication: SHA-256
+    * Cipher: AES-256-CBC
+    * HMAC Authentication: SHA-512
 7. Staying in the advanced configuration, set the following options on the TLS Authentication tab.
     * Check `Use additional TLS authentication`
     * Set the key file to the `ta.key` file you downloaded from the server
