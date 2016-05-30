@@ -11,7 +11,18 @@ It is possible to upgrade from Wheezy to Jessie in place.  The general approach 
 
 ## Preparing for the upgrade
 
-You will need to migrate passwords in `vars/user.yml` to the `secret` directory.  (TODO: more detailed instructions on what to do)
+You will need to migrate passwords in `vars/user.yml` to the `secret` directory.  For each ansible variable holding a password, create a file in the `secret` directory with the name of the variable.  Put the password in the file.  So for example, if your variable `db_admin_password` has the value `foobar`, then you will have a file `secret/db_admin_passwrd` with the contents `foobar`.  There's a newline after the password.
+
+Variables that need migrated this way are:
+
+* db_admin_password
+* encfs_password
+* mail_db_opendmarc_password
+* mail_db_password
+* owncloud_db_password
+* selfoss_db_password
+* selfoss_password_hash
+* webmail_db_password
 
 ## Upgrade details
 
