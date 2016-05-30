@@ -15,14 +15,14 @@ You will need to migrate passwords in `vars/user.yml` to the `secret` directory.
 
 Variables that need migrated this way are:
 
-* db_admin_password
-* encfs_password
-* mail_db_opendmarc_password
-* mail_db_password
-* owncloud_db_password
-* selfoss_db_password
-* selfoss_password_hash
-* webmail_db_password
+* `db_admin_password`
+* `encfs_password`
+* `mail_db_opendmarc_password`
+* `mail_db_password`
+* `owncloud_db_password`
+* `selfoss_db_password`
+* `selfoss_password_hash`
+* `webmail_db_password`
 
 ## Upgrade details
 
