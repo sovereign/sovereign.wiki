@@ -6,8 +6,11 @@ It is possible to upgrade from Wheezy to Jessie in place.  The general approach 
 ## Important notes
 
 * There is an open pull request (#507) for restoring the webmail role.  If you rely on webmail, e.g., for configuring sieve filters, you should delay upgrading or else be willing to work with the pull request as-is.
+
+## Backwards-incompatible changes
+
 * The owncloud role on the jessie branch installs the latest version of ownCloud (currently v9).  If you are running v8 or earlier, you should either upgrade ownCloud before you upgrade the OS or modify the role to use the packages for your version of ownCloud.
-* TODO: list of backwards incompatible changes
+* Let's Encrypt is used for server certificates.  There is no provision for installing other certificates (self-signed or otherwise).
 
 ## Preparing for the upgrade
 
