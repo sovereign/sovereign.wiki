@@ -11,8 +11,9 @@ It is possible to upgrade from Wheezy to Jessie in place.  The general approach 
 
 * The owncloud role on the jessie branch installs the latest version of ownCloud (currently v9).  If you are running v8 or earlier, you should either upgrade ownCloud before you upgrade the OS or modify the role to use the packages for your version of ownCloud.
 * Let's Encrypt is used for server certificates.  There is no provision for installing other certificates (self-signed or otherwise).
+* The webmail role moves to Roundcube 1.2.1 and installs from source instead of packages.  There is no provision for migrating the database.  Roundcube settings will have to be migrated manually.
 
-## Preparing for the upgrade
+## Preparing for the Sovereign upgrade
 
 You will need to migrate passwords in `vars/user.yml` to the `secret` directory.  For each ansible variable holding a password, create a file in the `secret` directory with the name of the variable.  Put the password in the file.  So for example, if your variable `db_admin_password` has the value `foobar`, then you will have a file `secret/db_admin_passwrd` with the contents `foobar`.  There's a newline after the password.
 
@@ -25,7 +26,6 @@ Variables that need migrated this way are:
 * `owncloud_db_password`
 * `selfoss_db_password`
 * `selfoss_password_hash`
-* `webmail_db_password`
 
 ## Upgrade details
 
