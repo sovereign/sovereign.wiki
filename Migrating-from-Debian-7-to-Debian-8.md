@@ -5,7 +5,7 @@ It is possible to upgrade from Wheezy to Jessie in place.  The general approach 
 
 ## Important notes
 
-* There is an open pull request (#507) for restoring the webmail role.  If you rely on webmail, e.g., for configuring sieve filters, you should delay upgrading or else be willing to work with the pull request as-is.
+* There is an open pull request (#590) for restoring the webmail role.  If you rely on webmail, e.g., for configuring sieve filters, you should delay upgrading or else be willing to work with the pull request as-is.
 
 ## Backwards-incompatible changes
 
