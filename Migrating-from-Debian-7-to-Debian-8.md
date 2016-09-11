@@ -12,6 +12,7 @@ It is possible to upgrade from Wheezy to Jessie in place.  The general approach 
 * The owncloud role on the jessie branch installs the latest version of ownCloud (currently v9).  If you are running v8 or earlier, you should either upgrade ownCloud before you upgrade the OS or modify the role to use the packages for your version of ownCloud.
 * Let's Encrypt is used for server certificates.  There is no provision for installing other certificates (self-signed or otherwise).
 * The webmail role moves to Roundcube 1.2.1 and installs from source instead of packages.  There is no provision for migrating the database.  Roundcube settings will have to be migrated manually.
+* The mailserver role uses TLS over the mail submission port (587) instead of SSL over the SMTPS port (465).  The latter has been deprecated for some time.  Mail clients must be reconfigured after the upgrade.
 
 ## Preparing for the Sovereign upgrade
 
