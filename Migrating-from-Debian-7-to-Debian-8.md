@@ -34,3 +34,7 @@ Variables that need migrated this way are:
 * As a precaution, stop as many services as possible before starting the upgrade: apache2, dnsmasq, openvpn, dovecot, opendkim, solr, opendmarc, postfix, postgresql, mysql, collect, and monit.
 * During the upgrade, some package installs will ask if you want to overwrite configurations with the package maintainer's version or keep your modified version.  Choose the package maintainer's version.  You will use sovereign to fix configuration files after the upgrade.
 * It is not necessary to reboot if you are not upgrading the kernel.  Upgrade, purge removed packages per instructions, and rerun your sovereign playbook.
+
+## Cleanup
+
+* Check `/etc/rc.local` and if there is iptables setup there, remove it, since the setup has moved in Debian 8.
