@@ -9,6 +9,7 @@ After you've enabled the `vpn` role, here is how you use it.  The Ansible script
 ## Debian and Ubuntu
 
 1. Install the `network-manager-openvpn` package.
+  - You'll probably also need the `network-manager-openvpn-gnome` package, or whichever package is appropriate for you desktop environment.
 2. Copy the directory `/etc/openvpn/laptop` from the server.
 3. Choose to configure VPN from the network manager and add a new OpenVPN connection.
 4. Set the following options on the VPN tab: 
