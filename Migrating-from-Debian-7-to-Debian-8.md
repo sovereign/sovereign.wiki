@@ -3,10 +3,6 @@ It is possible to upgrade from Wheezy to Jessie in place.  The general approach 
 * Upgrade the server in place.  There are good instructions [here](https://www.debian.org/releases/stable/i386/release-notes/ch-upgrading.en.html) and, for linode users, [here](https://www.linode.com/docs/security/upgrading/upgrade-to-debian-8-jessie).
 * Run the sovereign playbook for Jessie to update configurations reset by the upgrade.
 
-## Important notes
-
-* There is an open pull request (#590) for restoring the webmail role.  If you rely on webmail, e.g., for configuring sieve filters, you should delay upgrading or else be willing to work with the pull request as-is.
-
 ## Backwards-incompatible changes
 
 * The owncloud role on the jessie branch installs the latest version of ownCloud (currently v9).  If you are running v8 or earlier, you should either upgrade ownCloud before you upgrade the OS or modify the role to use the packages for your version of ownCloud.
