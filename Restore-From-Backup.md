@@ -7,7 +7,7 @@
 4. Run the playbooks (assuming you still have a local repo with your certs, keys, and variables intact)
 
 5. Stop all services.
-   ```
+```
 /etc/init.d/monit stop
 /etc/init.d/dovecot stop
 /etc/init.d/dspam stop
@@ -21,12 +21,12 @@
 ```
 
 6. Determine which archives to restore
-   ```
+```
 root@vps3:~# tarsnap --list-archives | sort
 ```
 
 7. Restore each one in a `screen` window. It might take a while — I only got ~2Mbps on each tarsnap restore command. By running all of the restore commands simultaneously you can get a higher aggregate download rate.
-   ```
+```
 tarsnap -x -v -C / -f 20140506-030001-daily-decrypted
 tarsnap -x -v -C / -f 20140506-030001-daily-home
 tarsnap -x -v -C / -f 20140506-030001-daily-root
