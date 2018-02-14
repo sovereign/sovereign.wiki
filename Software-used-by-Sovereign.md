@@ -52,7 +52,7 @@
 | selfoss (own repo)          | -                              |             | -                    |         |        |        |
 | owncloud (own repo)         | -                              |             | -                    |         |        |        |
 | openvpn                     | 2.4.4                          |             | 2.4.4-2              |         |        |        |
-| dnsmasq                     | 2.78                           |             | 2.78-2               |         |        |        |
+| dnsmasq                     | 2.78                           |             | 2.78-3               |         |        |        |
 | roundcube (own)             | 1.3.3                          |             | 1.3.3+dfsg.1-2       |         |        |        |
 | prosody (own repo)          | 0.10.0                         |             | 0.10.0-1             |         |        |        |
 | lua-sec                     | 0.6                            | 0.5.1       | 0.6-3                |         |        |        |
