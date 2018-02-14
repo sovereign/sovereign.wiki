@@ -57,3 +57,5 @@
 | prosody (own repo)          | 0.10.0                          |             |         |        |        |
 | lua-sec                     | 0.6                             | 0.5.1       |         |        |        |
 |                             |                                 |             |         |        |        |
+
+Note: It's convenient to edit this table using [Tables Generator](http://www.tablesgenerator.com/markdown_tables)
