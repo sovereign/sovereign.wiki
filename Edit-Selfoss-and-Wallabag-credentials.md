@@ -12,7 +12,10 @@ Some people had issues with their **selfoss** and **wallabag** credentials. Here
 - Log into the wallabag db: `psql wallabag`
 - With `\d` you'll get all tables. To quit the view type `q`
 - My users table was clear, but look it up with: `SELECT * FROM users;`
-- If empty, add your user with: INSERT INTO users VALUES (1,'**login**','1bbc43879ee7fb5c78c8dcefee1f9f31d0ffe4f2','**login**','your@mail.adress'); 
+- If empty, add your user with:
+`begin;
+INSERT INTO users VALUES (1,'**login**','1bbc43879ee7fb5c78c8dcefee1f9f31d0ffe4f2','**login**','your@mail.adress');
+commit;`
 - Otherwise change the existing entry accordingly. Be sure to end your sql-statements with ";"
 - You don't have to provide your mail adress.
 - Type `\q` to quit psql
