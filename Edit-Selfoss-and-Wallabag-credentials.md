@@ -20,4 +20,4 @@ commit;`
 - You don't have to provide your mail adress.
 - Type `\q` to quit psql
 
-As it took me second try at a new installation, be shure to replace the 'login's with your credentials in the sha1 generator and the INSERT statement :-)
+As it took me second try at a new installation, be sure to replace the 'login's with your credentials in the sha1 generator and the INSERT statement :-)
