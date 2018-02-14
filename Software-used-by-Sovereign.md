@@ -1,61 +1,61 @@
-| Software/Package            | bionic                          | xenial      | stretch | wheezy | trusty |
-|-----------------------------|---------------------------------|-------------|---------|--------|--------|
-| apache2                     | 2.4.29                          |             |         |        |        |
-| apt-transport-https         |                                 |             |         |        |        |
-| apticron                    |                                 |             |         |        |        |
-| git                         |                                 |             |         |        |        |
-| htop                        |                                 |             |         |        |        |
-| molly-guard                 |                                 |             |         |        |        |
-| ruby                        |                                 |             |         |        |        |
-| encfs                       |                                 |             |         |        |        |
-| fuse                        |                                 |             |         |        |        |
-| libfuse-dev                 |                                 |             |         |        |        |
-| libpam-google-authenticator |                                 |             |         |        |        |
-| ansible                     | 2.3.1                           |             |         |        |        |
-| ntp                         |                                 |             |         |        |        |
-| postgresql                  | 10.2                            |             |         |        |        |
-| python-psycopg2             |                                 |             |         |        |        |
-| fail2ban                    |                                 |             |         |        |        |
-| lynis                       |                                 |             |         |        |        |
-| rkhunter                    |                                 |             |         |        |        |
-| ufw                         |                                 |             |         |        |        |
-| gitolite3                   |                                 |             |         |        |        |
-| znc                         |                                 |             |         |        |        |
-| check-rbl (own repo)        |  ? perhaps rblcheck-20020316-10 | -           | -       | -      | -      |
-| dovecot                     | 2.2.33.2                        |             |         |        |        |
-| postfix                     |                                 |             |         |        |        |
-| postgrey                    |                                 |             |         |        |        |
-| rspamd (own repo)           | -                               | -           | -       | -      | -      |
-| redis-server                |                                 |             |         |        |        |
-| dovecot-solr                |                                 |             |         |        |        |
-| solr-tomcat                 |                                 |             |         |        |        |
-| php                         |                                 |             |         |        |        |
-| php-soap                    |                                 |             |         |        |        |
-| php-cli                     |                                 |             |         |        |        |
-| php-imap                    |                                 |             |         |        |        |
-| php-pgsql                   |                                 |             |         |        |        |
-| php-gd                      |                                 |             |         |        |        |
-| php-curl                    |                                 |             |         |        |        |
-| php-mcrypt                  |                                 |             |         |        |        |
-| php-tidy                    |                                 |             |         |        |        |
-| php-sqlite                  |                                 |             |         |        |        |
-| php-pspell                  |                                 |             |         |        |        |
-| php-intl                    |                                 |             |         |        |        |
-| aspell                      |                                 |             |         |        |        |
-| aspell-en                   |                                 |             |         |        |        |
-| composer (own repo)         | 1.6.2                           | 1.0.0~beta2 |         |        |        |
-| wallabag (own)              | -                               |             |         |        |        |
-| tarsnap (own)               | -                               |             |         |        |        |
-| collectd                    |                                 |             |         |        |        |
-| logwatch                    |                                 |             |         |        |        |
-| monit                       |                                 |             |         |        |        |
-| selfoss (own repo)          | -                               |             |         |        |        |
-| owncloud (own repo)         | -                               |             |         |        |        |
-| openvpn                     | 2.4.4                           |             |         |        |        |
-| dnsmasq                     | 2.78                            |             |         |        |        |
-| roundcube (own)             | 1.3.3                           |             |         |        |        |
-| prosody (own repo)          | 0.10.0                          |             |         |        |        |
-| lua-sec                     | 0.6                             | 0.5.1       |         |        |        |
-|                             |                                 |             |         |        |        |
+| Software/Package            | bionic                         | xenial      | buster/testing       | stretch | wheezy | trusty |
+|-----------------------------|--------------------------------|-------------|----------------------|---------|--------|--------|
+| apache2                     | 2.4.29                         |             | 2.4.29-2             |         |        |        |
+| apt-transport-https         |                                |             | 1.6~alpha7           |         |        |        |
+| apticron                    |                                |             | 1.1.62               |         |        |        |
+| git                         |                                |             | 1:2.15.1-3           |         |        |        |
+| htop                        |                                |             | 2.0.2-1              |         |        |        |
+| molly-guard                 |                                |             | 0.7.1                |         |        |        |
+| ruby                        |                                |             | 1:2.5~1              |         |        |        |
+| encfs                       |                                |             | 1.9.2-2+b1           |         |        |        |
+| fuse                        |                                |             | 2.9.7-1              |         |        |        |
+| libfuse-dev                 |                                |             | 2.9.7-1              |         |        |        |
+| libpam-google-authenticator |                                |             | 20170702-1           |         |        |        |
+| ansible                     | 2.3.1                          |             | 2.4.3.0+dfsg-1       |         |        |        |
+| ntp                         |                                |             | 1:4.2.8p10+dfsg-6    |         |        |        |
+| postgresql                  | 10.2                           |             | 10+189               |         |        |        |
+| python-psycopg2             |                                |             | 2.7.3-2              |         |        |        |
+| fail2ban                    |                                |             | 0.10.2-1             |         |        |        |
+| lynis                       |                                |             | 2.6.0-1              |         |        |        |
+| rkhunter                    |                                |             | 1.4.4-3              |         |        |        |
+| ufw                         |                                |             | 0.35-5               |         |        |        |
+| gitolite3                   |                                |             | 3.6.7-2              |         |        |        |
+| znc                         |                                |             | 1.6.5-2+b2           |         |        |        |
+| check-rbl (own repo)        | ? perhaps rblcheck-20020316-10 | -           | -                    | -       | -      | -      |
+| dovecot-*                   | 2.2.33.2                       |             | 1:2.2.33.2-1         |         |        |        |
+| postfix                     |                                |             | 3.2.5-1              |         |        |        |
+| postgrey                    |                                |             | 1.36-5               |         |        |        |
+| rspamd (own repo)           | -                              | -           | -                    | -       | -      | -      |
+| redis-server                |                                |             | 5:4.0.7-1            |         |        |        |
+| dovecot-solr                |                                |             | 1:2.2.33.2-1         |         |        |        |
+| solr-tomcat                 |                                |             | 3.6.2+dfsg-11        |         |        |        |
+| php                         |                                |             | 1:7.2+60             |         |        |        |
+| php-soap                    |                                |             | 1:7.2+60             |         |        |        |
+| php-cli                     |                                |             | 1:7.2+60             |         |        |        |
+| php-imap                    |                                |             | 1:7.2+60             |         |        |        |
+| php-pgsql                   |                                |             | 1:7.2+60             |         |        |        |
+| php-gd                      |                                |             | 1:7.2+60             |         |        |        |
+| php-curl                    |                                |             | 1:7.2+60             |         |        |        |
+| php-mcrypt                  |                                |             | 1:7.2+60             |         |        |        |
+| php-tidy                    |                                |             | 1:7.2+60             |         |        |        |
+| php-sqlite                  |                                |             | php-sqlite3 1:7.2+60 |         |        |        |
+| php-pspell                  |                                |             | 1:7.2+60             |         |        |        |
+| php-intl                    |                                |             | 1:7.2+60             |         |        |        |
+| aspell                      |                                |             | 0.60.7~20110707-4    |         |        |        |
+| aspell-en                   |                                |             | 2017.08.24-0-0.1     |         |        |        |
+| composer (own repo)         | 1.6.2                          | 1.0.0~beta2 | 1.6.2-1              |         |        |        |
+| wallabag (own)              | -                              |             | -                    |         |        |        |
+| tarsnap (own)               | -                              |             | -                    |         |        |        |
+| collectd                    |                                |             | 5.7.1-1.1            |         |        |        |
+| logwatch                    |                                |             | 7.4.3+git20161207-2  |         |        |        |
+| monit                       |                                |             | 1:5.25.1-1           |         |        |        |
+| selfoss (own repo)          | -                              |             | -                    |         |        |        |
+| owncloud (own repo)         | -                              |             | -                    |         |        |        |
+| openvpn                     | 2.4.4                          |             | 2.4.4-2              |         |        |        |
+| dnsmasq                     | 2.78                           |             | 2.78-2               |         |        |        |
+| roundcube (own)             | 1.3.3                          |             | 1.3.3+dfsg.1-2       |         |        |        |
+| prosody (own repo)          | 0.10.0                         |             | 0.10.0-1             |         |        |        |
+| lua-sec                     | 0.6                            | 0.5.1       | 0.6-3                |         |        |        |
+|                             |                                |             |                      |         |        |        |
 
 Note: It's convenient to edit this table using [Tables Generator](http://www.tablesgenerator.com/markdown_tables)
