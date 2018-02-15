@@ -21,7 +21,7 @@
 | ufw                         |                                |             | 0.35-5               |         |        |        |
 | gitolite3                   |                                |             | 3.6.7-2              |         |        |        |
 | znc                         |                                |             | 1.6.5-2+b2           |         |        |        |
-| check-rbl (own repo)        | ? perhaps rblcheck-20020316-10 | -           | -                    | -       | -      | -      |
+| check-rbl (own repo)        | ? perhaps rblcheck-20020316-10 | -           | rblcheck-20020316-10 | -       | -      | -      |
 | dovecot-*                   | 2.2.33.2                       |             | 1:2.2.33.2-1         |         |        |        |
 | postfix                     |                                |             | 3.2.5-1              |         |        |        |
 | postgrey                    |                                |             | 1.36-5               |         |        |        |
