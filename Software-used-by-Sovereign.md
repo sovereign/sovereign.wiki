@@ -56,6 +56,7 @@
 | roundcube (own)             | 1.3.3                          |             | 1.3.3+dfsg.1-2       |         |        |        |
 | prosody (own repo)          | 0.10.0                         |             | 0.10.0-1             |         |        |        |
 | lua-sec                     | 0.6                            | 0.5.1       | 0.6-3                |         |        |        |
+| z-push |                    |                                |             | -                    |         | | |
 |                             |                                |             |                      |         |        |        |
 
 Note: It's convenient to edit this table using [Tables Generator](http://www.tablesgenerator.com/markdown_tables)
