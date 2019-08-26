@@ -13,14 +13,14 @@ Upgrades!
 * Selfoss 2.17
 * Z-push 2.5.1
 
-Also some notes for under-the-hood:
+Also some notes for under the hood.
 
 * Upgrade to tomcat8 for mail search
 * Upgrade to php7 and drop all dependencies on php5
 
 MySQL is no longer required. The server can be run on postgres and sqlite.
 
-## Preparing for the upgrade
+## Upgrade preparation
 
 I had to make no special preparations for the upgrade.  I was coming from Roundcube 1.2.4 and Owncloud 9.x (last stable release supported on jessie), and database migrations were handled by those packages after install.
 
