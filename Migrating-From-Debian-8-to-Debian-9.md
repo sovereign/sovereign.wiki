@@ -42,6 +42,8 @@ You may also need to restart apache2 after running the roles that add php7 exten
 
 You may need to remove php5 manually using `apt`.
 
+You may need to remove `/etc/logrotate.d/z-push` as the package installs `/etc/logrotate.d/z-push.lr` along-side of it.
+
 With owncloud, you will go through its normal upgrade process the first time you hit its landing page.
 
 With roundcube and the web client, I had to go to settings and enable view of several folders the first time I logged in.
