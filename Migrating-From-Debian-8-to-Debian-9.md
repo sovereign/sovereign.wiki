@@ -47,3 +47,5 @@ You may need to remove `/etc/logrotate.d/z-push` as the package installs `/etc/l
 With owncloud, you will go through its normal upgrade process the first time you hit its landing page.
 
 With roundcube and the web client, I had to go to settings and enable view of several folders the first time I logged in.
+
+For solr (mail search), update the permissions on `/decrypted/solr` e.g. `chown -R tomcat8:tomcat8 /decrypted/solr`.
