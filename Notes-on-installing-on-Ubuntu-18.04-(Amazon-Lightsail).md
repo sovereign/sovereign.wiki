@@ -20,8 +20,10 @@ Php sqlite is now php-sqlite3 (check all names and all added extensions)
 Make a swap file 1024 MB - composer could not allocate memory
 
 If using ssh specify —-private-key when running playbook or add it to ansible inventory file.
+Sudo su
+Edit authorised keys for deploy user (copy contents of the ubuntu user’s authorised_keys file)
 
-E.g. to go here.
+E.g. command to go here.
 
 
 
