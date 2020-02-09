@@ -4,6 +4,7 @@ Box specs: todo
 
 Services used - xmpp and git, znc(?) commented out
 
+had to update the letsencrypt api url to acmev2
 
 Ansible 2.10 - update all state=installed to state=present in all playbooks
 
