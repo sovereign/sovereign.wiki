@@ -1,4 +1,6 @@
-I have had some success getting things working on Ubuntu 18.04. I haven't tried all services and have mail and roundcube working so far on Amazon Lightsail.
+# Ubuntu 18.04 Guide (Incomplete)
+
+I have had some success getting things working on Ubuntu 18.04. I haven't tried all services and have mail and roundcube working so far on Amazon Lightsail. I haven't upgraded roundcube yet. The version installed by the playbooks is from 2017.
 
 Dovecot and roundcube were challenging - see https://github.com/sovereign/sovereign/issues/796
 
@@ -14,7 +16,7 @@ Note that I haven't installed git, xmpp or tarsnap so I don't know if they work.
 Here is the list of stuff I had to change:
 
 I had to update the letsencrypt api url to acmev2 in the playbooks
-I was using Ansible 2.10 - update all state=installed to state=present in all playbooks
+I was using Ansible 2.10 - updated all state=installed to state=present in all playbooks
 Rename all occurrences of tomcat7 to tomcat9 but leave user and group as tomcat (you'll need to search and replace in the playbooks)
 
 I've installed Php 7.2 - many of the playbooks specify php5. It's ancient. Ubuntu will install PHP 7.2 (at time of writing)
@@ -28,16 +30,19 @@ Need to install php-mbstring
 Some php extension names have changed.
 Php-zip
 Php sqlite is now php-sqlite3 (check all names and all added extensions)
+I think I had to add php-tidy too
 
-If using ssh specify —-private-key when running playbook or add it to ansible inventory file.
+## ssh 
 
-Sudo su to get root on lightsail
+If using ssh specify —-private-key when running playbook or add it to an ansible inventory file.
 
+Sudo su to get root on lightsail for restarting some services
 
 I had to edit authorised_keys for the deploy user (copy contents of the ubuntu user’s authorised_keys file)
 
 That's all for now.
 
+Remember to look in system log files for the individual services & apps e.g. /var/www/roundcube/logs/errors and /var/log/mail.log for errors relating to sending and receiving email.
 
 
 
