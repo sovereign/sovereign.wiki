@@ -4,6 +4,8 @@ I have had some success getting things working on Ubuntu 18.04. I haven't tried 
 
 Dovecot and roundcube were challenging - see https://github.com/sovereign/sovereign/issues/796
 
+**You'll need to make the config changes outlined in the above thread**
+
 My fork of the playbooks is at https://github.com/codecowboy/sovereign
 You need to open ports in the Lightsail console as well as on the box itself within Ubuntu. That is probably also the case for DigitalOcean and others.
 
