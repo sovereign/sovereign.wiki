@@ -15,22 +15,19 @@ Note that I haven't installed git, xmpp or tarsnap so I don't know if they work.
 
 Here is the list of stuff I had to change:
 
-I had to update the letsencrypt api url to acmev2 in the playbooks
-I was using Ansible 2.10 - updated all state=installed to state=present in all playbooks
-Rename all occurrences of tomcat7 to tomcat9 but leave user and group as tomcat (you'll need to search and replace in the playbooks)
+* I had to update the letsencrypt api url to acmev2 in the playbooks
+* I was using Ansible 2.10 - updated all state=installed to state=present in all playbooks
+* Rename all occurrences of tomcat7 to tomcat9 but leave user and group as tomcat (you'll need to search and replace in the playbooks)
+* I've installed Php 7.2 - many of the playbooks specify php5. It's ancient. Ubuntu will install PHP 7.2 (at time of writing)
+* PHP no longer has mcrypt by default so needs to be manually compiled and added to php.ini
+* https://lukasmestan.com/install-mcrypt-extension-in-php7-2/
+* Need to install php-mbstring
 
-I've installed Php 7.2 - many of the playbooks specify php5. It's ancient. Ubuntu will install PHP 7.2 (at time of writing)
+Some php extension names have changed:
 
-PHP no longer has mcrypt by default so needs to be manually compiled and added to php.ini
-
-https://lukasmestan.com/install-mcrypt-extension-in-php7-2/
-
-Need to install php-mbstring
-
-Some php extension names have changed.
-Php-zip
-Php sqlite is now php-sqlite3 (check all names and all added extensions)
-I think I had to add php-tidy too
+* Php-zip
+* Php sqlite is now php-sqlite3 (check all names and all added extensions)
+* I think I had to add php-tidy too
 
 ## ssh 
 
@@ -38,11 +35,11 @@ If using ssh specify —-private-key when running playbook or add it to an ansib
 
 Sudo su to get root on lightsail for restarting some services
 
-I had to edit authorised_keys for the deploy user (copy contents of the ubuntu user’s authorised_keys file)
+I had to edit `authorised_keys` for the deploy user (copy contents of the ubuntu user’s authorised_keys file)
 
 That's all for now.
 
-Remember to look in system log files for the individual services & apps e.g. /var/www/roundcube/logs/errors and /var/log/mail.log for errors relating to sending and receiving email.
+Remember to look in system log files for the individual services & apps e.g. `/var/www/roundcube/logs/errors` and `/var/log/mail.log` for errors relating to sending and receiving email.
 
 
 
