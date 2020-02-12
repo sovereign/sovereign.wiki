@@ -1,6 +1,6 @@
 # Ubuntu 18.04 Guide (Incomplete)
 
-I have had some success getting things working on Ubuntu 18.04. I haven't tried all services and have mail and roundcube working so far on Amazon Lightsail. I haven't upgraded roundcube yet. The version installed by the playbooks is from 2017.
+I have had some success getting things working on Ubuntu 18.04. I haven't tried all services but have mail and roundcube working so far on Amazon Lightsail. Owncloud is running too but I haven't tested connecting clients yet. I haven't upgraded roundcube yet. The version installed by the playbooks is from 2017.
 
 Dovecot and roundcube were challenging - see https://github.com/sovereign/sovereign/issues/796
 
