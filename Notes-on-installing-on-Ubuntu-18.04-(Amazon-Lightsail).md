@@ -8,20 +8,20 @@ My fork of the playbooks is at https://github.com/codecowboy/sovereign
 You need to open ports in the Lightsail console as well as on the box itself within Ubuntu. That is probably also the case for DigitalOcean and others.
 
 Rough List 
-
-`53                         ALLOW       Anywhere                  (DNS)`
-`60000:61000/udp            ALLOW       Anywhere                  (Mosh)`
-`80/tcp                     ALLOW       Anywhere                  (http)`
-`443/tcp                    ALLOW       Anywhere                  (https)`
-`22/tcp                     ALLOW       Anywhere                  (ssh)`
-`25/tcp                     ALLOW       Anywhere                  (SMTP - outgoing?)`
-`465/tcp                    ALLOW       Anywhere                  (SMTPS) `
-`587/tcp                    ALLOW       Anywhere                  (MSA - mail related) `
-`993/tcp                    ALLOW       Anywhere                  Dovecote -IMAP`
-`995/tcp                    ALLOW       Anywhere                  Dovecot -IMAP`
-`6697/tcp                   ALLOW       Anywhere                  (IRC)`
-`1194/udp                   ALLOW       Anywhere                  (Open VPN)`
-
+```
+53                         ALLOW       Anywhere                  (DNS)
+60000:61000/udp            ALLOW       Anywhere                  (Mosh)
+80/tcp                     ALLOW       Anywhere                  (http)
+443/tcp                    ALLOW       Anywhere                  (https)
+22/tcp                     ALLOW       Anywhere                  (ssh)
+25/tcp                     ALLOW       Anywhere                  (SMTP - outgoing?)
+465/tcp                    ALLOW       Anywhere                  (SMTPS)
+587/tcp                    ALLOW       Anywhere                  (MSA - mail related)
+993/tcp                    ALLOW       Anywhere                  Dovecote -IMA
+995/tcp                    ALLOW       Anywhere                  Dovecot -IMAP
+6697/tcp                   ALLOW       Anywhere                  (IRC)
+1194/udp                   ALLOW       Anywhere                  (Open VPN)
+```
 Amazon Lightsail box is 1 GB RAM, 1 vCPU, 40 GB SSD ($5 / month)
 
 Make a swap file for 1024 MB - composer could not allocate memory without this. Google for instructions on creating a swapfile on Ubuntu 18.04. You may see memory errors during deployment otherwise. It's also good practice.
