@@ -4,6 +4,8 @@ I have had some success getting things working on Ubuntu 18.04. I haven't tried 
 
 Dovecot and roundcube were challenging - see https://github.com/sovereign/sovereign/issues/796
 
+https://github.com/sovereign/sovereign/issues/802
+
 **You'll need to make the config changes outlined in the above thread**
 
 My fork of the playbooks is at https://github.com/codecowboy/sovereign
@@ -57,6 +59,11 @@ I had to edit `authorised_keys` for the deploy user (copy contents of the ubuntu
 That's all for now.
 
 Remember to look in system log files for the individual services & apps e.g. `/var/www/roundcube/logs/errors` and `/var/log/mail.log` for errors relating to sending and receiving email.
+
+**Not working:**
+
+Dovecot needs some attention - see last comment https://github.com/sovereign/sovereign/issues/796
+Monitoring of tomcat. See https://github.com/sovereign/sovereign/issues/802
 
 
 
