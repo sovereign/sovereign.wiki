@@ -8,7 +8,6 @@ https://github.com/sovereign/sovereign/issues/802
 
 **You'll need to make the config changes outlined in the above thread**
 
-My fork of the playbooks is at https://github.com/codecowboy/sovereign
 You need to open ports in the Lightsail console as well as on the box itself within Ubuntu. That is probably also the case for DigitalOcean and others.
 
 Rough List 
@@ -30,7 +29,7 @@ Amazon Lightsail box is 1 GB RAM, 1 vCPU, 40 GB SSD ($5 / month)
 
 Make a swap file for 1024 MB - composer could not allocate memory without this. Google for instructions on creating a swapfile on Ubuntu 18.04. You may see memory errors during deployment otherwise. It's also good practice.
 
-Note that I haven't installed git, xmpp or tarsnap so I don't know if they work. I have also only tested roundcube and the mailserver so far
+Note that I haven't installed git, xmpp or tarsnap so I don't know if they work. I have also only tested roundcube and the mailserver so far (Edit - owncloud also works fine with mobile clients)
 
 Here is the list of stuff I had to change:
 
@@ -56,8 +55,6 @@ Sudo su to get root on lightsail for restarting some services
 
 I had to edit `authorised_keys` for the deploy user (copy contents of the ubuntu user’s authorised_keys file)
 
-That's all for now.
-
 Remember to look in system log files for the individual services & apps e.g. `/var/www/roundcube/logs/errors` and `/var/log/mail.log` for errors relating to sending and receiving email.
 
 **Not working:**
@@ -65,7 +62,9 @@ Remember to look in system log files for the individual services & apps e.g. `/v
 Dovecot needs some attention - see last comment https://github.com/sovereign/sovereign/issues/796
 Monitoring of tomcat. See https://github.com/sovereign/sovereign/issues/802
 
-ZNC - https://launchpad.net/~teward/+archive/ubuntu/znc contains more up to date versions. ZNC did not install correctly when I ran the playbooks. Have not investigated but this should get you further:
+ZNC - config didn't get copied over correctly it seems.
+
+https://launchpad.net/~teward/+archive/ubuntu/znc contains more up to date versions. ZNC did not install correctly when I ran the playbooks. Have not investigated but this should get you further:
 
 `sudo add-apt-repository ppa:teward/znc`
 `sudo apt-get update`
