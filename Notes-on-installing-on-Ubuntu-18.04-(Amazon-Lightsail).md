@@ -67,8 +67,11 @@ ZNC - config didn't get copied over correctly it seems.
 https://launchpad.net/~teward/+archive/ubuntu/znc contains more up to date versions. ZNC did not install correctly when I ran the playbooks. Have not investigated but this should get you further:
 
 `sudo add-apt-repository ppa:teward/znc`
+
 `sudo apt-get update`
+
 `sudo apt-get install znc znc-dbg znc-dev znc-perl znc-python znc-tcl`
+
 
 The above would need to be added to the znc task.
 
