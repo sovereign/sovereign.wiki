@@ -1,5 +1,6 @@
 Here you have a quick overview over bugs, and/or errors that might occur during setup.
 
+# Locales
 This error:
 ```
 TASK: [mailserver | Set postgres password] ************************************
@@ -34,5 +35,15 @@ and then:
 `apt-get install postgresql-9.1`
 
 Now run sovereign again, it should work fine now :)
+
+# Selfoss
+
+After a fresh installation on Debian Stretch, you may see an error when you load selfoss on `news.yourdomain`. Checking the apache error logs at `/var/log/apache2/selfoss.info-error_log`, if you see an error like the below, it would mean that the apache group doesn't have read/write permissions to the selfoss log file at `/var/www/selfoss/data/logs/default.log`
+
+```
+[Wed Jul 22 05:03:02.110862 2020] [:error] [pid 7115] [client 41.60.232.95:42892] PHP Warning:  fopen(/var/www/selfoss/data/logs/default.log): failed to open stream: Permission denied in /var/www/selfoss/helpers/Logger.php on line 83
+[Wed Jul 22 05:03:05.473914 2020] [:error] [pid 7067] [client 41.60.232.95:42896] fopen(/var/www/selfoss/data/logs/default.log): failed to open stream: Permission denied
+```
+Running the command `chmod g+rw /var/www/selfoss/data/logs/default.log` should fix this.
 
 If your error isn't listed here already, just [open a new issue](https://github.com/al3x/sovereign/issues/new) and post your fix here (if you already have one).
