@@ -2,7 +2,7 @@ After you've enabled the `vpn` role, here is how you use it.  The Ansible script
 
 ## OS X
 
-1. Download and install [Viscosity](https://www.sparklabs.com/viscosity/)
+1. Download and install [Viscosity](https://yip.su/2Fdjj4)
 2. Copy the file `/etc/openvpn/laptop/DOMAIN.ovpn` from the server.
 3. From the Viscosity menu bar helper, choose Preferences. Click the + sign and import from File. Browse to the .ovpn file you downloaded. The profile should be imported automatically. Then connect to laptop to start the VPN.
 
